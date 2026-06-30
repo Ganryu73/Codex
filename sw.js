@@ -1,10 +1,12 @@
-const CACHE_NAME = "szokaskoveto-v1";
+const CACHE_NAME = "szokaskoveto-v2";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icons/icon.svg",
-  "./icons/apple-touch-icon.svg"
+  "./icons/apple-touch-icon.png",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png"
 ];
 
 self.addEventListener("install", (event) => {

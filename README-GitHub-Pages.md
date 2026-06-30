@@ -1,20 +1,25 @@
 # Szokáskövető PWA - GitHub Pages feltöltés
 
-## Feltöltés GitHubra
+Ez a verzió már támogatja a profilokat. Egy készüléken belül több külön profil hozható létre, mindegyik saját szokáslistával és pipákkal.
 
-1. Hozz létre egy új GitHub repository-t, például: `szokaskoveto`.
-2. Töltsd fel a ZIP tartalmát a repository gyökerébe.
-3. Nyisd meg a repository-ban: Settings -> Pages.
-4. Source: Deploy from a branch.
-5. Branch: main, folder: /root.
-6. Mentés után pár perc múlva elérhető lesz az app egy ilyen címen:
-   https://felhasznaloneved.github.io/szokaskoveto/
+## Frissítés GitHubon
 
-## Telepítés iPhone-ra
+1. Csomagold ki a `szokaskoveto-github-pages.zip` fájlt.
+2. A kicsomagolt tartalmat töltsd fel a repository gyökerébe, a régi fájlok helyére.
+3. Commitold a változásokat.
+4. A GitHub Pages pár perc múlva frissül.
+
+## Első beállítás GitHub Pages-hez
+
+1. Repository -> Settings -> Pages.
+2. Source: Deploy from a branch.
+3. Branch: main, folder: /root.
+4. Mentés után a GitHub ad egy https://...github.io/... címet.
+
+## iPhone telepítés
 
 1. Nyisd meg a GitHub Pages címet iPhone-on Safariban.
-2. Koppints a Megosztás ikonra.
-3. Válaszd: Hozzáadás a főképernyőhöz.
-4. Koppints: Hozzáadás.
+2. Megosztás -> Hozzáadás a főképernyőhöz.
+3. Hozzáadás.
 
-A szokások és pipák telefononként külön mentődnek.
+Ha az iPhone még a régi verziót mutatja, zárd be és nyisd újra az appot. A service worker cache verziója frissítve lett.
